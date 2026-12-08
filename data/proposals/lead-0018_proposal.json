@@ -1,0 +1,31 @@
+{
+  "lead_id": "lead-0018",
+  "client_name": "Client",
+  "service_fit": "ai_automation",
+  "title": "Invoice Processing Automation with AI",
+  "scope": [
+    "Data ingestion and OCR of invoices",
+    "Automated extraction of key fields (invoice number, date, amount, vendor)",
+    "Validation and error handling",
+    "Integration with existing ERP system",
+    "Reporting dashboard for audit and analytics"
+  ],
+  "deliverables": [
+    "OCR model trained on client data",
+    "Data extraction pipeline (ETL)",
+    "API for ERP integration",
+    "User interface for manual review",
+    "Documentation and user guide",
+    "Training session for staff"
+  ],
+  "timeline_weeks": 4,
+  "price_range_pkr": [
+    2000000,
+    3500000
+  ],
+  "assumptions": [
+    "Client will provide sample invoices and access to ERP APIs",
+    "Client will allocate internal resources for data labeling and testing"
+  ],
+  "next_step": "Schedule kickoff meeting"
+}

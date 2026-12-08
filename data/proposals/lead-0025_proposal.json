@@ -1,0 +1,31 @@
+{
+  "lead_id": "lead-0025",
+  "client_name": "Unnamed Client",
+  "service_fit": "web_backend",
+  "title": "E-commerce Backend Redesign for Scalable Architecture",
+  "scope": [
+    "Conduct comprehensive audit of current backend architecture and performance bottlenecks",
+    "Design and implement a microservices-based architecture to support high traffic and scalability",
+    "Integrate robust caching, load balancing, and database sharding strategies",
+    "Ensure compliance with security best practices and data protection regulations",
+    "Provide detailed documentation and knowledge transfer to client\u2019s dev team"
+  ],
+  "deliverables": [
+    "Architecture design blueprint",
+    "Microservices implementation and deployment scripts",
+    "Performance benchmark reports",
+    "Security audit report",
+    "Comprehensive documentation",
+    "Knowledge transfer session"
+  ],
+  "timeline_weeks": 6,
+  "price_range_pkr": [
+    1500000,
+    3000000
+  ],
+  "assumptions": [
+    "Access to current codebase and infrastructure is granted",
+    "Client\u2019s internal team will provide timely feedback and approvals"
+  ],
+  "next_step": "Schedule kickoff meeting"
+}

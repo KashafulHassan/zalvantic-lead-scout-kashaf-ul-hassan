@@ -1,0 +1,30 @@
+{
+  "lead_id": "lead-0036",
+  "client_name": "Client",
+  "service_fit": "web_backend",
+  "title": "Urgent Cloud Migration of Data Pipeline",
+  "scope": [
+    "Assess current on-premise data pipeline architecture and dependencies",
+    "Design a scalable cloud architecture (AWS/GCP/Azure) for data ingestion, processing, and storage",
+    "Implement migration scripts and orchestrate data transfer with minimal downtime",
+    "Set up monitoring, logging, and automated alerts for the new cloud pipeline"
+  ],
+  "deliverables": [
+    "Cloud architecture design document",
+    "Migration plan and timeline",
+    "Automated data ingestion and processing scripts",
+    "Deployment scripts and CI/CD pipeline",
+    "Monitoring and alerting dashboard"
+  ],
+  "timeline_weeks": 2,
+  "price_range_pkr": [
+    1200000,
+    2500000
+  ],
+  "assumptions": [
+    "Client will provide access to current infrastructure and data sources",
+    "Client will allocate necessary cloud credits and resources",
+    "Client will assign a project liaison for timely approvals"
+  ],
+  "next_step": "Schedule kickoff meeting"
+}

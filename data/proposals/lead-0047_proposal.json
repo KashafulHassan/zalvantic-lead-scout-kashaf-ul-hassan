@@ -1,0 +1,30 @@
+{
+  "lead_id": "lead-0047",
+  "client_name": "Client",
+  "service_fit": "ai_automation",
+  "title": "Customer Support Chatbot Development Proposal",
+  "scope": [
+    "Design and develop a natural language processing chatbot tailored to the client\u2019s support workflows",
+    "Integrate the chatbot with existing CRM and ticketing systems",
+    "Implement multilingual support and fallback escalation to human agents",
+    "Deploy on secure cloud infrastructure with monitoring and analytics",
+    "Provide training and documentation for client staff"
+  ],
+  "deliverables": [
+    "Functional chatbot prototype",
+    "API integration documentation",
+    "Deployment scripts and environment setup",
+    "User training guide",
+    "Post-launch support plan"
+  ],
+  "timeline_weeks": 4,
+  "price_range_pkr": [
+    1200000,
+    2500000
+  ],
+  "assumptions": [
+    "Client will provide access to existing support data and APIs",
+    "Client will allocate internal resources for content and testing"
+  ],
+  "next_step": "Schedule a kickoff meeting"
+}

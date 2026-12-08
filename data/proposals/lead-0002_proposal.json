@@ -1,0 +1,30 @@
+{
+  "lead_id": "lead-0002",
+  "client_name": "Unnamed Client",
+  "service_fit": "web_backend",
+  "title": "E-commerce Backend Redesign for Scalability",
+  "scope": [
+    "Analyze current architecture and identify bottlenecks",
+    "Design a scalable microservices-based backend with load balancing",
+    "Implement API gateway and secure authentication",
+    "Integrate CI/CD pipeline for automated deployments"
+  ],
+  "deliverables": [
+    "Detailed architecture blueprint",
+    "Fully implemented backend services",
+    "API documentation",
+    "Deployment scripts and CI/CD configuration",
+    "Performance benchmark report"
+  ],
+  "timeline_weeks": 5,
+  "price_range_pkr": [
+    1500000,
+    2500000
+  ],
+  "assumptions": [
+    "Client will provide access to current codebase and infrastructure",
+    "Client will allocate internal resources for testing and feedback",
+    "Client will approve design decisions within 48 hours of presentation"
+  ],
+  "next_step": "Schedule kickoff meeting"
+}

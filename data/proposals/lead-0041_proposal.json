@@ -1,0 +1,30 @@
+{
+  "lead_id": "lead-0041",
+  "client_name": "Unnamed Client",
+  "service_fit": "ai_automation",
+  "title": "Customer Support Chatbot Development",
+  "scope": [
+    "Define chatbot requirements and user flows",
+    "Design and develop AI-powered chatbot backend",
+    "Integrate chatbot with existing customer support channels",
+    "Conduct end-to-end testing and quality assurance",
+    "Deploy chatbot to production environment and provide handover"
+  ],
+  "deliverables": [
+    "Functional chatbot prototype",
+    "Fully integrated backend with APIs",
+    "User and technical documentation",
+    "Deployment package and configuration scripts",
+    "Post-deployment support plan"
+  ],
+  "timeline_weeks": 2,
+  "price_range_pkr": [
+    1500000,
+    2500000
+  ],
+  "assumptions": [
+    "Client will provide access to existing support data and APIs",
+    "Client will allocate a dedicated point of contact for timely feedback"
+  ],
+  "next_step": "Schedule kickoff meeting"
+}

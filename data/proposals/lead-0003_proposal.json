@@ -1,0 +1,26 @@
+{
+  "lead_id": "lead-0003",
+  "client_name": "Unnamed Client",
+  "service_fit": "web_backend",
+  "title": "Sales Analytics Dashboard Development",
+  "scope": [
+    "Requirement gathering and data source integration",
+    "Design and development of interactive dashboard with real-time analytics",
+    "Deployment and user training"
+  ],
+  "deliverables": [
+    "Fully functional web dashboard",
+    "Source code and deployment scripts",
+    "User manual and training session"
+  ],
+  "timeline_weeks": 2,
+  "price_range_pkr": [
+    1500000,
+    2500000
+  ],
+  "assumptions": [
+    "Client will provide access to sales data and necessary APIs",
+    "Client will allocate internal resources for testing and feedback"
+  ],
+  "next_step": "Schedule kickoff meeting to finalize requirements and data access details"
+}

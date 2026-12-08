@@ -1,0 +1,30 @@
+{
+  "lead_id": "lead-0035",
+  "client_name": "Unnamed Client",
+  "service_fit": "ai_automation",
+  "title": "Invoice Processing Automation with AI",
+  "scope": [
+    "Requirement gathering and data source integration",
+    "Design and development of AI model for invoice OCR and data extraction",
+    "Implementation of workflow automation and integration with existing ERP",
+    "Testing, validation, and user training"
+  ],
+  "deliverables": [
+    "Detailed project plan and timeline",
+    "Fully functional AI-powered invoice processing system",
+    "API integration with ERP system",
+    "User documentation and training materials",
+    "Post-deployment support plan"
+  ],
+  "timeline_weeks": 6,
+  "price_range_pkr": [
+    1800000,
+    2200000
+  ],
+  "assumptions": [
+    "Client will provide access to historical invoice data and ERP system",
+    "Client will assign a project liaison for timely feedback",
+    "Client will provide necessary hardware or cloud resources for deployment"
+  ],
+  "next_step": "Schedule a discovery call"
+}

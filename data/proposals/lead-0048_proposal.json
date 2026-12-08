@@ -1,0 +1,34 @@
+{
+  "lead_id": "lead-0048",
+  "client_name": "Client",
+  "service_fit": "ai_automation",
+  "title": "Customer Support Chatbot Development Proposal",
+  "scope": [
+    "Requirement gathering and use\u2011case definition",
+    "Design and architecture of chatbot",
+    "Development of NLP model and integration with backend",
+    "Testing and quality assurance",
+    "Deployment and monitoring",
+    "Knowledge base integration and analytics"
+  ],
+  "deliverables": [
+    "Functional chatbot integrated with website and messaging platforms",
+    "NLP model and training data set",
+    "Technical documentation",
+    "User guide",
+    "Deployment scripts",
+    "Analytics dashboard",
+    "Maintenance plan"
+  ],
+  "timeline_weeks": 7,
+  "price_range_pkr": [
+    1500000,
+    3000000
+  ],
+  "assumptions": [
+    "Client will provide access to existing customer data and support channels",
+    "Client will provide timely feedback and approvals",
+    "Client will provide hosting environment or we will use our cloud"
+  ],
+  "next_step": "Schedule a kickoff meeting to discuss requirements and finalize scope."
+}

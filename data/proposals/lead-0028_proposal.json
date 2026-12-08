@@ -1,0 +1,30 @@
+{
+  "lead_id": "lead-0028",
+  "client_name": "Client",
+  "service_fit": "web_backend",
+  "title": "E-commerce Backend Redesign for Scalability",
+  "scope": [
+    "Conduct architecture audit and identify bottlenecks",
+    "Redesign database schema and implement sharding for high traffic",
+    "Integrate microservices for payment, inventory, and order management",
+    "Implement CI/CD pipeline and automated testing",
+    "Provide performance monitoring and scaling strategy"
+  ],
+  "deliverables": [
+    "Architecture audit report",
+    "Redesigned database schema and migration scripts",
+    "Microservices codebase with Docker containers",
+    "CI/CD pipeline setup and documentation",
+    "Performance monitoring dashboard and scaling guidelines"
+  ],
+  "timeline_weeks": 7,
+  "price_range_pkr": [
+    2000000,
+    3500000
+  ],
+  "assumptions": [
+    "Existing codebase is accessible and documented",
+    "Client will provide necessary API keys and hosting environment"
+  ],
+  "next_step": "Schedule a discovery call to discuss requirements and timelines"
+}
