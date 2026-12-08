@@ -1,0 +1,35 @@
+{
+  "lead_id": "lead-0023",
+  "client_name": "Unnamed Client",
+  "service_fit": "web_backend",
+  "title": "E-commerce Backend Redesign for Scalability",
+  "scope": [
+    "Comprehensive architecture review and redesign",
+    "Migration to microservices with container orchestration",
+    "Database scaling and sharding strategy",
+    "API performance optimization and rate limiting",
+    "Security hardening and compliance checks",
+    "CI/CD pipeline setup and automation"
+  ],
+  "deliverables": [
+    "Detailed architecture diagram and migration blueprint",
+    "Containerized microservices codebase",
+    "Automated unit and integration tests",
+    "Deployment scripts and Kubernetes manifests",
+    "Performance benchmark reports",
+    "Security audit report",
+    "User and admin documentation"
+  ],
+  "timeline_weeks": 8,
+  "price_range_pkr": [
+    2000000,
+    3500000
+  ],
+  "assumptions": [
+    "Access to current codebase and infrastructure details",
+    "Stakeholder availability for requirement clarification",
+    "Data migration support from current database",
+    "Hosting environment can accommodate containerized services"
+  ],
+  "next_step": "Schedule kickoff meeting with the client to finalize requirements and project plan"
+}

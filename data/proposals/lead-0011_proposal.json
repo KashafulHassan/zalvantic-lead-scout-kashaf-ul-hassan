@@ -1,0 +1,28 @@
+{
+  "lead_id": "lead-0011",
+  "client_name": "[Client Name]",
+  "service_fit": "ai_automation",
+  "title": "Customer Support Chatbot Development",
+  "scope": [
+    "Design and implement a natural language understanding (NLU) model tailored to the client\u2019s product domain",
+    "Integrate the chatbot with existing CRM and ticketing systems via secure APIs",
+    "Deploy the solution on a scalable cloud platform with monitoring and analytics dashboards"
+  ],
+  "deliverables": [
+    "Fully functional chatbot application",
+    "NLU model and training data repository",
+    "API integration documentation",
+    "Deployment scripts and cloud configuration guide",
+    "User training manual and support documentation"
+  ],
+  "timeline_weeks": 5,
+  "price_range_pkr": [
+    1500000,
+    2500000
+  ],
+  "assumptions": [
+    "Client will provide access to existing customer data and ticketing system APIs",
+    "Client will allocate internal resources for content curation and testing during the project"
+  ],
+  "next_step": "Schedule kickoff meeting"
+}

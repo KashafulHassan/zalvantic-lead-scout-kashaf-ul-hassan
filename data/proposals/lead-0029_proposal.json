@@ -1,0 +1,33 @@
+{
+  "lead_id": "lead-0029",
+  "client_name": "Client",
+  "service_fit": "web_backend",
+  "title": "Cloud Data Pipeline Migration Project",
+  "scope": [
+    "Assessment of current data pipeline architecture",
+    "Design of cloud-based data pipeline architecture",
+    "Implementation of data ingestion, transformation, and storage services",
+    "Data migration and validation",
+    "Performance optimization and monitoring setup",
+    "Knowledge transfer and documentation"
+  ],
+  "deliverables": [
+    "Detailed architecture design document",
+    "Fully deployed cloud data pipeline",
+    "Data migration scripts and validation reports",
+    "Monitoring dashboards and alerting setup",
+    "User training and knowledge transfer sessions",
+    "Project closure report"
+  ],
+  "timeline_weeks": 8,
+  "price_range_pkr": [
+    2000000,
+    3500000
+  ],
+  "assumptions": [
+    "Client will provide access to existing data pipeline and infrastructure",
+    "Client will provide necessary credentials and data for migration",
+    "Client will allocate internal resources for testing and validation"
+  ],
+  "next_step": "Schedule kickoff meeting to gather detailed requirements and confirm scope"
+}
