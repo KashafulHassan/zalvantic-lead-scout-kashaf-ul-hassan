@@ -1,0 +1,31 @@
+{
+  "lead_id": "lead-0006",
+  "client_name": "Client",
+  "service_fit": "ai_automation",
+  "title": "Sales Analytics Dashboard Development",
+  "scope": [
+    "Design and develop a responsive web dashboard for real\u2011time sales metrics",
+    "Integrate with existing CRM and ERP data sources via secure APIs",
+    "Implement role\u2011based access control and user management",
+    "Provide interactive visualizations (charts, tables, filters) using modern JS libraries",
+    "Ensure mobile compatibility and cross\u2011browser support",
+    "Deliver comprehensive documentation and training materials"
+  ],
+  "deliverables": [
+    "Fully functional web dashboard application",
+    "API integration layer and data connectors",
+    "User and admin interface designs",
+    "Deployment scripts and environment setup guide",
+    "User manual and training videos"
+  ],
+  "timeline_weeks": 7,
+  "price_range_pkr": [
+    2000000,
+    3500000
+  ],
+  "assumptions": [
+    "Client will provide access to necessary data sources and APIs",
+    "Client will supply branding guidelines and content for the dashboard"
+  ],
+  "next_step": "Schedule a kickoff meeting on 2026\u201112\u201120 with agenda: 1) Project objectives and success criteria, 2) Data source integration details and API specifications, 3) Dashboard feature prioritization and mock\u2011up review, 4) Timeline, milestones, and resource allocation, 5) Roles, responsibilities, and communication plan."
+}
