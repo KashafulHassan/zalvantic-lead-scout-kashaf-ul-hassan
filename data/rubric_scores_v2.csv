@@ -1,0 +1,21 @@
+lead_id,R1,R2,R3,R4,R5,R6,pass,note
+lead-0002,1,1,1,1,1,1,yes,
+lead-0003,1,1,0,1,1,1,yes,R3: still 2 weeks for data integration + real-time dashboard + training (critique fixed R2 but did not flag timeline); need verified = sales-analytics dashboard so no lead mix-up
+lead-0006,1,1,1,1,1,1,yes,
+lead-0009,1,1,1,1,1,1,yes,
+lead-0011,1,1,1,1,1,1,yes,
+lead-0016,1,1,1,1,1,1,yes,
+lead-0017,1,1,0,1,1,1,yes,R3: unchanged from v1 - 4-week timeline still includes 4 weeks of post-deployment support
+lead-0018,1,1,1,1,1,1,yes,
+lead-0023,1,1,1,1,1,1,yes,
+lead-0025,1,1,1,1,1,1,yes,
+lead-0028,1,1,1,1,1,1,yes,
+lead-0029,1,1,1,1,1,1,yes,client_name came back as an empty string (not a rubric fail but a regression from v1)
+lead-0035,1,1,1,1,1,1,yes,
+lead-0036,1,1,1,1,1,1,yes,
+lead-0040,1,1,1,1,1,1,yes,
+lead-0041,1,1,0,1,1,1,yes,R3: still 2 weeks for a production chatbot with channel integration and QA
+lead-0042,1,1,1,1,1,1,yes,
+lead-0047,1,1,1,1,1,1,yes,
+lead-0048,1,1,1,1,1,1,yes,
+lead-0049,1,1,1,1,1,1,yes,
