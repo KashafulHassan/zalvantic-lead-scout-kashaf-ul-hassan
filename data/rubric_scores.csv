@@ -1,0 +1,21 @@
+lead_id,R1,R2,R3,R4,R5,R6,pass,note
+lead-0002,1,1,1,1,1,1,yes,scope specific to backend redesign; price consistent; 5 weeks plausible
+lead-0003,1,0,0,1,1,1,no,R2: dashboard need is ai_automation per labels.csv but draft says web_backend; R3: 2 weeks too short for data integration + real-time dashboard + training; need verified = sales-analytics dashboard (not cloud pipeline) so title/scope match - no lead mix-up
+lead-0006,1,0,1,1,1,1,yes,R2: dashboard need is ai_automation per labels.csv but draft says web_backend
+lead-0009,1,1,1,1,1,1,yes,phased migration plan is good; 7 weeks and 2-3.5M PKR plausible
+lead-0011,1,1,1,1,1,1,yes,
+lead-0016,1,0,1,1,1,1,yes,R2: dashboard need is ai_automation per labels.csv but draft says web_backend
+lead-0017,1,1,0,1,1,1,yes,R3: 4-week timeline already includes 4 weeks of post-deployment support plus model training and ERP integration - internally inconsistent
+lead-0018,1,1,1,1,1,1,yes,
+lead-0023,1,1,1,1,1,1,yes,
+lead-0025,1,1,1,1,1,1,yes,
+lead-0028,1,1,1,1,1,1,yes,
+lead-0029,1,1,1,1,1,1,yes,
+lead-0035,1,1,1,1,1,1,yes,
+lead-0036,1,1,0,1,1,1,yes,R3: 2 weeks implausible for full cloud data-pipeline migration with CI/CD and monitoring
+lead-0040,1,1,1,1,1,1,yes,
+lead-0041,1,1,0,1,1,1,yes,R3: 2 weeks implausible for requirements + build + channel integration + QA + production deploy of a chatbot
+lead-0042,1,1,0,1,1,1,yes,R3: 4 weeks implausible for microservices + DB sharding + K8s + CI/CD (same scope as lead-0028 at 7 weeks)
+lead-0047,1,1,1,1,1,1,yes,
+lead-0048,1,1,1,1,1,1,yes,
+lead-0049,1,0,1,1,1,1,yes,R2: dashboard need is ai_automation per labels.csv but draft says web_backend
