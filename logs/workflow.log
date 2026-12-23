@@ -1,0 +1,19 @@
+2026-12-23 20:45:57,366 INFO received lead_id=live-2981459b
+2026-12-23 20:45:58,010 INFO scored lead_id=live-2981459b temperature=hot service_fit=ai_automation
+2026-12-23 20:46:00,498 INFO drafted lead_id=live-2981459b
+2026-12-23 20:46:00,499 INFO awaiting approval lead_id=live-2981459b
+2026-12-23 20:47:11,901 INFO received lead_id=live-8e1c2e09
+2026-12-23 20:47:12,223 INFO scored lead_id=live-8e1c2e09 temperature=hot service_fit=ai_automation
+2026-12-23 20:47:13,742 WARNING retry lead_id=live-8e1c2e09 stage=drafting reason=validation retry=1/1 error=ValidationError: 1 validation error for Proposal service_fit String should match pattern '^(ai_automation|web_backend)$' [type=string_pattern_mismatch, input_value='ai_automation|web_backend', input_type=str] For further information visit https://errors.pydantic.dev/2.14/v/string_pattern_mismatch
+2026-12-23 20:47:15,892 INFO drafted lead_id=live-8e1c2e09
+2026-12-23 20:47:15,893 INFO awaiting approval lead_id=live-8e1c2e09
+2026-12-23 20:48:48,040 INFO approved lead_id=live-2981459b edited=[]
+2026-12-23 20:48:48,044 INFO sent lead_id=live-2981459b file=data/outbox/live-2981459b_summary.md
+2026-12-23 20:49:57,147 INFO received lead_id=live-e4bac58f
+2026-12-23 20:49:57,148 ERROR failed lead_id=live-e4bac58f stage=scoring error=RuntimeError: GROQ_API_KEY is not set in the current environment.
+2026-12-23 20:49:57,188 INFO received lead_id=live-f44f763a
+2026-12-23 20:49:57,188 ERROR failed lead_id=live-f44f763a stage=scoring error=RuntimeError: GROQ_API_KEY is not set in the current environment.
+2026-12-23 20:49:59,744 INFO received lead_id=live-3da0e1a0
+2026-12-23 20:49:59,895 ERROR failed lead_id=live-3da0e1a0 stage=scoring error=RuntimeError: HTTP 401 (openai/gpt-oss-20b @ https://api.groq.com/openai/v1/chat/completions): {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+2026-12-23 20:49:59,903 INFO received lead_id=live-28335e48
+2026-12-23 20:50:00,003 ERROR failed lead_id=live-28335e48 stage=scoring error=RuntimeError: HTTP 401 (openai/gpt-oss-20b @ https://api.groq.com/openai/v1/chat/completions): {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
